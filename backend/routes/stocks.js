@@ -6,8 +6,9 @@ const router = express.Router();
 
 router.get('/analyse/:ticker', async (req, res) => {
   try {
-    const ticker = req.params.ticker;
+    const ticker = req.params.ticker.toUpperCase();
     const stockData = await fetchStockData(ticker);
+    if (stockData.error) return res.status(400).json(stockData);
     const aiResult = await getAIRecommendation(stockData);
     res.json({ ...stockData, ...aiResult });
   } catch (err) {

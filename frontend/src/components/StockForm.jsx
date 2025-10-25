@@ -45,9 +45,12 @@ const StockForm = ({ onResult }) => {
           className="ticker-input"
         />
         <button type="submit" className="analyse-button" disabled={loading}>
-          {loading ? 'Analysing…' : 'Analyse'}
+          {loading ? 'Analysing...' : 'Analyse'}
         </button>
       </div>
+      <p className="form-note">
+        ⚡ Now using live data from Alpha Vantage + AI insights
+      </p>
       {error && <p className="form-error">{error}</p>}
     </form>
   );
