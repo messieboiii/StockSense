@@ -1,0 +1,14 @@
+Name,Description,List Name,Checklist Items,Due Date
+Install Environment & Dependencies,Set up local development environment for StockSense MVP.,Setup & Environment,Install Node.js (LTS version);Verify node -v and npm -v;Install VS Code + Copilot/Codex;Run Codex scaffold prompt;Confirm folder structure created,2025-10-27
+Configure .env Files,Set up environment variables for API and frontend connection.,Setup & Environment,Add ALPHA_VANTAGE_API_KEY placeholder;Add OPENAI_API_KEY placeholder;Add VITE_API_URL=http://localhost:5000;Add .env to .gitignore;Run in mock mode to verify works,2025-10-28
+Run Local Servers,Start backend and frontend locally and confirm communication.,Setup & Environment,Start backend npm run dev;Start frontend npm run dev;Test CORS connection;Confirm UI loads;Commit initial working local build,2025-10-29
+Connect to Mock AI Data,Use fake data to simulate Buy/Hold/Sell logic before API keys.,Core Functionality,Replace services with mock data;Confirm randomised verdicts;Show rationale + confidence;Add 'Mock Mode' header banner,2025-10-30
+Enable Live APIs,Integrate Alpha Vantage + OpenAI APIs for real data.,Core Functionality,"Insert real API keys in .env;Replace mock code;Test AAPL, TSLA, SMT.L;Validate latency;Add error handling",2025-11-01
+AI Reasoning Tuning,Improve quality of GPT outputs for financial insights.,Core Functionality,Adjust GPT prompt tone;Ensure verdict + rationale always returned;Limit tokens to 150;Save example outputs for later fine-tuning,2025-11-02
+Logo & Branding,Apply StockSense logo and design theme.,UI & UX,Add StockSense_logo to header;Add homepage.png banner;Set dark theme;Use green/red verdict colors;Add tagline,2025-11-03
+Component Layout,Build main UI components and navigation.,UI & UX,"StockForm.jsx input + button;ResultCard.jsx output;Header.jsx nav + logo;Connect Home.jsx, Report.jsx, Watchlist.jsx routes",2025-11-04
+Polish User Experience,Improve usability and responsiveness.,UI & UX,Add loading spinner;Add error message;Add animations;Test mobile layout <420px,2025-11-05
+Local Testing Routine,Perform manual QA for local MVP build.,Testing & Version Control,Create test tickers list;Validate output accuracy;Check API timeouts;Record results in /tests/manual-results.md,2025-11-06
+GitHub Version Control,Set up GitHub repository and commit flow.,Testing & Version Control,git init;Create stocksense-mvp repo;Add remote + push;Use meaningful commits;Ignore .env and node_modules,2025-11-07
+Portfolio Dashboard (Placeholder),Prepare future feature for tracking holdings.,Future MVP Prep,Design holdings JSON template;Mock gain/loss display;Reserve UI space for next phase,2025-11-08
+Feature Backlog (Trello Ideas),Future ideas to expand StockSense MVP.,Future MVP Prep,Daily Top 5 Signals;Watchlist Alerts;Broker Integration API;News Sentiment Analysis;Mobile responsive graphs,2025-11-09

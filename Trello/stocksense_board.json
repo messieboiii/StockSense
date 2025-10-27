@@ -1,0 +1,142 @@
+{
+  "name": "StockSense MVP – Local Build Tracker",
+  "desc": "A Trello board to manage the local MVP development of StockSense, the AI-powered stock decision web app.",
+  "lists": [
+    { "name": "Backlog / Ideas", "pos": 1 },
+    { "name": "To Do", "pos": 2 },
+    { "name": "In Progress", "pos": 3 },
+    { "name": "Testing / Review", "pos": 4 },
+    { "name": "Done", "pos": 5 }
+  ],
+  "labels": [
+    { "name": "🧱 Setup", "color": "blue" },
+    { "name": "⚙️ Backend", "color": "gray" },
+    { "name": "💻 Frontend", "color": "purple" },
+    { "name": "🧠 AI Logic", "color": "orange" },
+    { "name": "🎨 UI / UX", "color": "pink" },
+    { "name": "🔍 Testing", "color": "yellow" },
+    { "name": "🧭 Version Control", "color": "green" },
+    { "name": "🚀 Future Features", "color": "sky" },
+    { "name": "🧩 Mock Mode", "color": "black" },
+    { "name": "⚡ Live Mode", "color": "red" }
+  ],
+  "cards": [
+    {
+      "name": "Install Environment & Dependencies",
+      "desc": "Set up local development environment for StockSense MVP.",
+      "due": "2025-10-27",
+      "idLabels": ["🧱 Setup"],
+      "checklists": [
+        { "name": "Tasks", "checkItems": ["Install Node.js (LTS version)", "Verify node -v and npm -v", "Install VS Code + Copilot/Codex", "Run Codex scaffold prompt", "Confirm folder structure created"] }
+      ]
+    },
+    {
+      "name": "Configure .env Files",
+      "desc": "Set up environment variables for API and frontend connection.",
+      "due": "2025-10-28",
+      "idLabels": ["🧱 Setup", "⚙️ Backend"],
+      "checklists": [
+        { "name": "Tasks", "checkItems": ["Add ALPHA_VANTAGE_API_KEY placeholder", "Add OPENAI_API_KEY placeholder", "Add VITE_API_URL=http://localhost:5000", "Add .env to .gitignore", "Verify mock mode runs"] }
+      ]
+    },
+    {
+      "name": "Run Local Servers",
+      "desc": "Start backend and frontend locally and confirm communication.",
+      "due": "2025-10-29",
+      "idLabels": ["🧱 Setup", "⚙️ Backend", "💻 Frontend"],
+      "checklists": [
+        { "name": "Tasks", "checkItems": ["Start backend npm run dev", "Start frontend npm run dev", "Test CORS connection", "Confirm UI loads", "Commit initial build"] }
+      ]
+    },
+    {
+      "name": "Connect to Mock AI Data",
+      "desc": "Use fake data to simulate Buy/Hold/Sell logic before API keys.",
+      "due": "2025-10-30",
+      "idLabels": ["🧩 Mock Mode", "🧠 AI Logic"],
+      "checklists": [
+        { "name": "Tasks", "checkItems": ["Replace services with mock data", "Confirm randomised verdicts", "Show rationale + confidence", "Add 'Mock Mode' header banner"] }
+      ]
+    },
+    {
+      "name": "Enable Live APIs",
+      "desc": "Integrate Alpha Vantage + OpenAI APIs for real data.",
+      "due": "2025-11-01",
+      "idLabels": ["⚡ Live Mode", "⚙️ Backend", "🧠 AI Logic"],
+      "checklists": [
+        { "name": "Tasks", "checkItems": ["Insert real API keys in .env", "Replace mock code", "Test AAPL, TSLA, SMT.L", "Validate latency", "Add error handling"] }
+      ]
+    },
+    {
+      "name": "AI Reasoning Tuning",
+      "desc": "Improve quality of GPT outputs for financial insights.",
+      "due": "2025-11-02",
+      "idLabels": ["🧠 AI Logic"],
+      "checklists": [
+        { "name": "Tasks", "checkItems": ["Adjust GPT prompt tone", "Ensure verdict + rationale returned", "Limit tokens to 150", "Save example outputs for fine-tuning"] }
+      ]
+    },
+    {
+      "name": "Logo & Branding",
+      "desc": "Apply StockSense logo and design theme.",
+      "due": "2025-11-03",
+      "idLabels": ["🎨 UI / UX", "💻 Frontend"],
+      "checklists": [
+        { "name": "Tasks", "checkItems": ["Add StockSense_logo to header", "Add homepage.png banner", "Set dark theme", "Use green/red verdict colours", "Add tagline"] }
+      ]
+    },
+    {
+      "name": "Component Layout",
+      "desc": "Build main UI components and navigation.",
+      "due": "2025-11-04",
+      "idLabels": ["💻 Frontend", "🎨 UI / UX"],
+      "checklists": [
+        { "name": "Tasks", "checkItems": ["StockForm.jsx input + button", "ResultCard.jsx output", "Header.jsx nav + logo", "Connect Home.jsx, Report.jsx, Watchlist.jsx routes"] }
+      ]
+    },
+    {
+      "name": "Polish User Experience",
+      "desc": "Improve usability and responsiveness.",
+      "due": "2025-11-05",
+      "idLabels": ["🎨 UI / UX"],
+      "checklists": [
+        { "name": "Tasks", "checkItems": ["Add loading spinner", "Add error message", "Add animations", "Test mobile layout <420px"] }
+      ]
+    },
+    {
+      "name": "Local Testing Routine",
+      "desc": "Perform manual QA for local MVP build.",
+      "due": "2025-11-06",
+      "idLabels": ["🔍 Testing"],
+      "checklists": [
+        { "name": "Tasks", "checkItems": ["Create test tickers list", "Validate output accuracy", "Check API timeouts", "Record results in /tests/manual-results.md"] }
+      ]
+    },
+    {
+      "name": "GitHub Version Control",
+      "desc": "Set up GitHub repository and commit flow.",
+      "due": "2025-11-07",
+      "idLabels": ["🧭 Version Control"],
+      "checklists": [
+        { "name": "Tasks", "checkItems": ["git init", "Create stocksense-mvp repo", "Add remote + push", "Use meaningful commits", "Ignore .env and node_modules"] }
+      ]
+    },
+    {
+      "name": "Portfolio Dashboard (Placeholder)",
+      "desc": "Prepare future feature for tracking holdings.",
+      "due": "2025-11-08",
+      "idLabels": ["🚀 Future Features"],
+      "checklists": [
+        { "name": "Tasks", "checkItems": ["Design holdings JSON template", "Mock gain/loss display", "Reserve UI space for next phase"] }
+      ]
+    },
+    {
+      "name": "Feature Backlog (Trello Ideas)",
+      "desc": "Future ideas to expand StockSense MVP.",
+      "due": "2025-11-09",
+      "idLabels": ["🚀 Future Features"],
+      "checklists": [
+        { "name": "Tasks", "checkItems": ["Daily Top 5 Signals", "Watchlist Alerts", "Broker Integration API", "News Sentiment Analysis", "Mobile responsive graphs"] }
+      ]
+    }
+  ]
+}
